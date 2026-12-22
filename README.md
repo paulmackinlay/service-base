@@ -28,14 +28,14 @@ to start using it just add this dependency to your POM.
 <dependency>
   <groupId>com.webotech</groupId>
   <artifactId>service-base</artifactId>
-  <version>1.2.1</version>
+  <version>1.2.2</version>
 </dependency>
 ```
 
 or this dependency in gradle
 
 ```groovy
-implementation 'com.webotech:service-base:1.2.1'
+implementation 'com.webotech:service-base:1.2.2'
 ```
 
 **Please use the latest version available in maven central - the version in this page may be old.**
@@ -54,12 +54,12 @@ import com.webotech.util.ServiceUtil;
 
 public class ExampleApp extends AbstractAppService<BasicAppContext> {
 
-  ExampleApp(String[] args) {
-    super(ServiceUtil.preemptAppProps(args).equipBasicContext("ExampleApp", args));
-  }
+    ExampleApp(String[] args) {
+        super(ServiceUtil.preemptAppProps(args).equipBasicContext("ExampleApp", args));
+    }
 
-  public static void main(String[] args) {
-    ServiceUtil.startService(new ExampleApp(args));
-  }
+    public static void main(String[] args) {
+        ServiceUtil.startService(new ExampleApp(args));
+    }
 }
 ```
